@@ -1,4 +1,4 @@
-# Adobe CS5 MP4 Importer Fix for Pink Color Tint
+# Adobe CS5 MP4 Fix for Color Tint
 Fixes bugged MP4 handling for old Adobe Premiere CS3, CS4, CS5 that introduces a slight pink color tint to all imported videos.
 
 I still own permanent copies of Adobe CS3/CS4/CS5 from before they switched to subscription model with CC.  Those versions do not handle modern MP4s correctly and introduce a slight pink tint on import.  For the longest time, that was the only reason for me to have to upgrade to Adobe CC.  
