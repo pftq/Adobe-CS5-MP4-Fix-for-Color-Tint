@@ -8,7 +8,7 @@ The issue is caused by Adobe defaulting the color profile of MP4s to Rec.601 - t
 I mainly built this for CS5, which is what I use currently, but the same approach should work for CS3 and CS4, which I also included variations for as a subfolder.  Let me know if it doesn't work (I haven't tested).
 
 Instructions:
-1. Download and unzip: https://github.com/pftq/Adobe-CS5-MP4-Importer-Fix-for-Pink-Tint/releases/tag/20261129
+1. Download and unzip: https://github.com/pftq/Adobe-CS5-MP4-Fix-for-Color-Tint/releases/tag/20261129
 2. Right-click Install.cmd and Run as Administrator.
 
 It should fix any  projects that already have MP4 as well.
