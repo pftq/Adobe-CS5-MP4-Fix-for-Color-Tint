@@ -13,6 +13,11 @@ Instructions:
 
 It should fix any  projects that already have MP4 as well.
 
+The bug is long documented for many years:
+- https://community.adobe.com/questions-529/color-hue-shift-after-export-in-after-effects-cs5-not-gamma-problem-how-to-fix-64445
+- https://www.dvxuser.com/threads/different-color-in-pp-cs5-why-different-than-vegas-and-players.229361/
+- https://www.wiggler.gr/2012/02/27/bt-601-and-bt-709-compatibility/index.html
+
 Credits:
 - FFmpeg, video and audio decoding, scaling, and color conversion.
 - PyAV, Python bindings for FFmpeg.
