@@ -3,7 +3,7 @@ Fixes bugged MP4 handling for old Adobe Premiere CS3, CS4, CS5 that introduces a
 
 I still own permanent copies of Adobe CS3/CS4/CS5 from before they switched to subscription model with CC.  Those versions do not handle modern MP4s correctly and introduce a slight pink tint on import.  For the longest time, that was the only reason for me to have to upgrade to Adobe CC.  
 
-The issue is caused by Adobe defaulting the color profile of MP4s to Rec.601 - the fix is having it default to Rec.709 (which most modern MP4s use).  The tricky part was figuring out how to get the decoder to do that, and in the end, it was easier to redirect the decoding process to FFmpeg (free-open source library).
+The issue is caused by Adobe defaulting the color profile of MP4s to Rec.601 - the fix is having it default to Rec.709 (which most modern MP4s use).  The tricky part was figuring out how to get the decoder to do that, and in the end, it was easier to redirect the decoding process to FFmpeg (free-open source library).  I ended up re-using a lot of the FFmpeg playback logic I've been using in my recent video tools, and I took it a step further to speed up MP4 playback in general as well.
 
 A second issue is that exported MP4s are Rec.601 but do not specify it or (in the case of setting to High profile) incorrectly claim to be 709 when they're not.  I include a second tool for fixing exported MP4s (will look at fixing the actual exporter directly later).
 
