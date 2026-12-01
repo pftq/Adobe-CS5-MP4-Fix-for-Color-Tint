@@ -5,7 +5,7 @@ I still own permanent copies of Adobe CS3/CS4/CS5 from before they switched to s
 
 The issue is caused by Adobe defaulting the color profile of MP4s to Rec.601 - the fix is having it default to Rec.709 (which most modern MP4s use).  The tricky part was figuring out how to get the decoder to do that, and in the end, it was easier to redirect the decoding process to FFmpeg (free-open source library).
 
-A second issue is that exported MP4s also assume Rec.601 but do not specify it.  I include a second tool for fixing exported MP4s (will look at fixing the actual exporter directly later).
+A second issue is that exported MP4s are Rec.601 but do not specify it or (in the case of setting to High profile) incorrectly claim to be 709 when they're not.  I include a second tool for fixing exported MP4s (will look at fixing the actual exporter directly later).
 
 I mainly built this for CS5, which is what I use currently, but the same approach should work for CS3 and CS4, which I also included variations for as a subfolder.  Let me know if it doesn't work (I haven't tested).
 
